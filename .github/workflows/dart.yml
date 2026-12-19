@@ -15,15 +15,17 @@ jobs:
       - uses: subosito/flutter-action@v2
         with:
           flutter-version: 3.24.5
-      - run: |
-          unzip -q *.zip
-          cd valentine_portfolio
+      - name: Build web
+        run: |
+          APP_DIR=$(dirname "$(find . -name pubspec.yaml -not -path './.git/*' | head -n1)")
+          cd "$APP_DIR"
+          echo "APP_DIR=$(pwd)" >> $GITHUB_ENV
           flutter create . --platforms=web
           flutter pub get
           flutter build web --release --base-href "/${{ github.event.repository.name }}/"
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: valentine_portfolio/build/web
+          path: ${{ env.APP_DIR }}/build/web
   deploy:
     needs: build
     runs-on: ubuntu-latest
