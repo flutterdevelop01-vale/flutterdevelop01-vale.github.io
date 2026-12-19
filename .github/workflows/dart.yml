@@ -22,7 +22,7 @@ jobs:
           echo "APP_DIR=$(pwd)" >> $GITHUB_ENV
           flutter create . --platforms=web --project-name valentine_portfolio
           flutter pub get
-          flutter build web --release --base-href "/${{ github.event.repository.name }}/"
+          flutter build web --release --base-href "/"
           cp web/ads.txt build/web/ads.txt
       - uses: actions/upload-pages-artifact@v3
         with:
