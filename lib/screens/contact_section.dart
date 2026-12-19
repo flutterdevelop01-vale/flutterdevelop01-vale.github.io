@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../widgets/section_title.dart';
 
@@ -74,29 +73,18 @@ class ContactSection extends StatelessWidget {
                   alignment: WrapAlignment.center,
                   children: [
                     _ContactButton(
-                      icon: FontAwesomeIcons.envelope,
+                      icon: Icons.email_outlined,
                       label: 'twesigyepastor7@gmail.com',
                       onTap: () =>
                           _launchUrl('mailto:twesigyepastor7@gmail.com'),
                     ),
                     _ContactButton(
-                      icon: FontAwesomeIcons.github,
+                      icon: Icons.code_rounded,
                       label: 'GitHub',
                       onTap: () => _launchUrl(
                         'https://github.com/twesigyepastor6-val/Flutter-applications-',
                       ),
                     ),
-                    // Add these when you have the links:
-                    // _ContactButton(
-                    //   icon: FontAwesomeIcons.linkedin,
-                    //   label: 'LinkedIn',
-                    //   onTap: () => _launchUrl('https://linkedin.com/in/YOUR_HANDLE'),
-                    // ),
-                    // _ContactButton(
-                    //   icon: FontAwesomeIcons.xTwitter,
-                    //   label: 'X',
-                    //   onTap: () => _launchUrl('https://x.com/YOUR_HANDLE'),
-                    // ),
                   ],
                 ).animate().fadeIn(delay: 200.ms, duration: 500.ms),
               ],
@@ -137,7 +125,7 @@ class _ContactButton extends StatelessWidget {
   Widget build(BuildContext context) {
     return OutlinedButton.icon(
       onPressed: onTap,
-      icon: FaIcon(icon, size: 18),
+      icon: Icon(icon, size: 18),
       label: Text(label),
       style: OutlinedButton.styleFrom(
         padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 16),
