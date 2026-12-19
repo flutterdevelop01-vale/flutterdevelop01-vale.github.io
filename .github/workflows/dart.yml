@@ -21,20 +21,6 @@ jobs:
           cd "$APP_DIR"
           echo "APP_DIR=$(pwd)" >> $GITHUB_ENV
           flutter create . --platforms=web --project-name valentine_portfolio
-          if ! grep -q 'pagead2.googlesyndication.com/pagead/js/adsbygoogle.js' web/index.html; then
-            python3 - <<'PY'
-            from pathlib import Path
-
-            index = Path("web/index.html")
-            html = index.read_text()
-            html = html.replace(
-                "<head>",
-                '<head>\n  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6374786977573326" crossorigin="anonymous"></script>',
-                1,
-            )
-            index.write_text(html)
-            PY
-          fi
           flutter pub get
           flutter build web --release --base-href "/${{ github.event.repository.name }}/"
           cp web/ads.txt build/web/ads.txt
