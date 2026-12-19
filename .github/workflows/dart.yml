@@ -20,7 +20,7 @@ jobs:
           APP_DIR=$(dirname "$(find . -name pubspec.yaml -not -path './.git/*' | head -n1)")
           cd "$APP_DIR"
           echo "APP_DIR=$(pwd)" >> $GITHUB_ENV
-          flutter create . --platforms=web
+          flutter create . --platforms=web --project-name valentine_portfolio
           flutter pub get
           flutter build web --release --base-href "/${{ github.event.repository.name }}/"
       - uses: actions/upload-pages-artifact@v3
