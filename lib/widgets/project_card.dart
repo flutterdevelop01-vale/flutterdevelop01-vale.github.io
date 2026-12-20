@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../models/project.dart';
 
@@ -93,10 +94,9 @@ class ProjectCard extends StatelessWidget {
                     Expanded(
                       child: Text(
                         project.title,
-                        style:
-                            Theme.of(context).textTheme.titleLarge?.copyWith(
-                                  fontWeight: FontWeight.w700,
-                                ),
+                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                              fontWeight: FontWeight.w700,
+                            ),
                       ),
                     ),
                   ],
@@ -153,7 +153,7 @@ class ProjectCard extends StatelessWidget {
                     if (project.githubUrl != null)
                       TextButton.icon(
                         onPressed: () => _launchUrl(project.githubUrl!),
-                        icon: const Icon(Icons.code_rounded, size: 18),
+                        icon: const Icon(FontAwesomeIcons.github, size: 18),
                         label: const Text('GitHub'),
                         style: TextButton.styleFrom(
                           foregroundColor:
