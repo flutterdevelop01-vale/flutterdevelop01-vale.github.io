@@ -7,6 +7,7 @@ import 'screens/home_section.dart';
 import 'screens/about_section.dart';
 import 'screens/projects_section.dart';
 import 'screens/contact_section.dart';
+import 'widgets/startup_loader.dart';
 
 void main() {
   runApp(
@@ -30,7 +31,7 @@ class PortfolioApp extends StatelessWidget {
           theme: AppTheme.lightTheme,
           darkTheme: AppTheme.darkTheme,
           themeMode: themeProvider.themeMode,
-          home: const PortfolioHomePage(),
+          home: const StartupLoader(child: PortfolioHomePage()),
         );
       },
     );

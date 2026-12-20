@@ -7,6 +7,7 @@ A clean, minimal portfolio website built with **Flutter Web**.
 - Minimal & modern design
 - Dark / Light mode toggle
 - Smooth animations & scroll transitions
+- Animated Lottie startup screen and technology brand icons
 - Fully responsive (mobile, tablet, desktop)
 - Projects showcase
 - Contact section with email & GitHub

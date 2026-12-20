@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
+import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../widgets/section_title.dart';
 
@@ -79,7 +80,7 @@ class ContactSection extends StatelessWidget {
                           _launchUrl('mailto:twesigyepastor7@gmail.com'),
                     ),
                     _ContactButton(
-                      icon: Icons.code_rounded,
+                      icon: FontAwesomeIcons.github,
                       label: 'GitHub',
                       onTap: () => _launchUrl(
                         'https://github.com/twesigyepastor6-val/Flutter-applications-',
