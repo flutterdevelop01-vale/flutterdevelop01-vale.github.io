@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_animate/flutter_animate.dart';
-import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 import '../widgets/section_title.dart';
 
 class AboutSection extends StatelessWidget {
@@ -95,12 +94,12 @@ class AboutSection extends StatelessWidget {
 
   Widget _skillsGrid(BuildContext context) {
     final skills = [
-      _SkillItem(icon: FontAwesomeIcons.flutter, label: 'Flutter'),
-      _SkillItem(icon: FontAwesomeIcons.dartLang, label: 'Dart'),
-      _SkillItem(icon: FontAwesomeIcons.paintbrush, label: 'UI/UX'),
-      _SkillItem(icon: FontAwesomeIcons.database, label: 'Local Storage'),
-      _SkillItem(icon: FontAwesomeIcons.server, label: 'REST APIs'),
-      _SkillItem(icon: FontAwesomeIcons.windowMaximize, label: 'Flutter Web'),
+      _SkillItem(icon: Icons.flutter_dash, label: 'Flutter'),
+      _SkillItem(icon: Icons.code, label: 'Dart'),
+      _SkillItem(icon: Icons.brush, label: 'UI/UX'),
+      _SkillItem(icon: Icons.storage, label: 'Local Storage'),
+      _SkillItem(icon: Icons.dns, label: 'REST APIs'),
+      _SkillItem(icon: Icons.web, label: 'Flutter Web'),
       _SkillItem(icon: Icons.bug_report, label: 'Debugging'),
       _SkillItem(icon: Icons.straighten, label: 'Clean Code'),
     ];
