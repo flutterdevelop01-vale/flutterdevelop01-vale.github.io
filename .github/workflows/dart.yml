@@ -21,9 +21,11 @@ jobs:
 
       - name: Create Android project and copy our code
         run: |
-          flutter create --project-name taskflow_flutter --platforms=android build_app
+          flutter create --project-name valentine_portfolio --platforms=android build_app
           cp pubspec.yaml build_app/pubspec.yaml
-          cp -r lib/* build_app/lib/
+          cp -r lib/. build_app/lib/
+          mkdir -p build_app/assets/images build_app/assets/animations
+          if [ -d assets ]; then cp -r assets/. build_app/assets/; fi
 
       - name: Build APK
         run: |
@@ -33,5 +35,5 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
-          name: taskflow-apk
+          name: portfolio-apk
           path: build_app/build/app/outputs/flutter-apk/app-armeabi-v7a-release.apk
