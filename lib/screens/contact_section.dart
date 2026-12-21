@@ -80,7 +80,7 @@ class ContactSection extends StatelessWidget {
                           _launchUrl('mailto:twesigyepastor7@gmail.com'),
                     ),
                     _ContactButton(
-                      icon: FontAwesomeIcons.github,
+                      icon: Icons.code,
                       label: 'GitHub',
                       onTap: () => _launchUrl(
                         'https://github.com/twesigyepastor6-val/Flutter-applications-',
