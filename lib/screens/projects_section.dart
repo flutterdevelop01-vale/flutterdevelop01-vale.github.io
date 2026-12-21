@@ -31,7 +31,7 @@ class ProjectsSection extends StatelessWidget {
               return Padding(
                 padding: const EdgeInsets.only(bottom: 20),
                 child: SizedBox(
-                  height: 320,
+                  height: 410,
                   child: ProjectCard(
                     project: entry.value,
                     index: entry.key,
