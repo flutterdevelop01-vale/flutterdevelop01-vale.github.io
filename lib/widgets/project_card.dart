@@ -153,7 +153,7 @@ class ProjectCard extends StatelessWidget {
                     if (project.githubUrl != null)
                       TextButton.icon(
                         onPressed: () => _launchUrl(project.githubUrl!),
-                        icon: const Icon(FontAwesomeIcons.github, size: 18),
+                        icon: const FaIcon(FontAwesomeIcons.github, size: 18),
                         label: const Text('GitHub'),
                         style: TextButton.styleFrom(
                           foregroundColor:
