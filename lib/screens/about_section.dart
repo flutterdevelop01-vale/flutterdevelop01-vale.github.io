@@ -101,8 +101,8 @@ class AboutSection extends StatelessWidget {
       _SkillItem(icon: FontAwesomeIcons.database, label: 'Local Storage'),
       _SkillItem(icon: FontAwesomeIcons.server, label: 'REST APIs'),
       _SkillItem(icon: FontAwesomeIcons.windowMaximize, label: 'Flutter Web'),
-      _SkillItem(icon: FontAwesomeIcons.bug, label: 'Debugging'),
-      _SkillItem(icon: FontAwesomeIcons.rulerCombined, label: 'Clean Code'),
+      _SkillItem(icon: Icons.bug_report, label: 'Debugging'),
+      _SkillItem(icon: Icons.straighten, label: 'Clean Code'),
     ];
 
     return Wrap(
